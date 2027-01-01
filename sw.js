@@ -2,7 +2,7 @@
    네트워크 우선(network-first): 항상 최신 index.html을 받아 오고,
    오프라인일 때만 캐시로 대신 보여 줍니다. localStorage와는 무관합니다. */
 const CACHE_PREFIX = 'salon-ledger-trial-';
-const CACHE_NAME = CACHE_PREFIX + 'v30';
+const CACHE_NAME = CACHE_PREFIX + 'v31';
 const CORE = [
   './',
   './index.html',
